@@ -6,3 +6,4 @@
 
 참조 문서
 * https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html
+* https://gist.github.com/ihoneymon/a28138ee5309c73e94f9
